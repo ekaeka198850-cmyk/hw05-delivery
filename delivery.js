@@ -13,14 +13,11 @@ const calculatedFee = baseFee +  distanceKm * perKmFee;
 
 // decision
 let isFreeDelivery = false;
-let deliveryFee = calculatedFee;
+let deliveryFee = 0;
 
 if (isMember || orderTotal >= 50) {
     isFreeDelivery = true;
     deliveryFee = 0;
+} else {
+    deliveryFee = calculatedFee;
 }
-// result
-const statusText =isFreeDelivery ? "free" : "paid";
-console.log(
-    `Order total: ${orderTotal}, distance: ${distanceKm} km, member: ${isMember} -> delivery is ${statusText} (fee: ${deliveryFee})`
-);
