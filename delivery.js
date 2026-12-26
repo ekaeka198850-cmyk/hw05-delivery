@@ -21,3 +21,5 @@ if (isMember || orderTotal >= 50) {
 } else {
     deliveryFee = calculatedFee;
 }
+// result 
+console.log(`order total: ${orderTotal}, distance: ${distanceKm} Km, member: ${isMember} -> fee: ${deliveryFee}`);
